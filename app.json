@@ -1,0 +1,10 @@
+{
+  "code": 1749,
+  "name": "2.0.86",
+  "notes": "Të reja:\n• Pamje e re në të gjitha faqet: Kreu, Kërko, Biblioteka, Radio, lojtari dhe Cilësimet.\n• 116 radio të njohura nga bota. Titulli i këngës te radiot shihet si duhet.\n• «Ndaje» jep lidhjen e këngës: kush e ka Jamyx, e dëgjon menjëherë.\n• Kur telefoni shtrihet, menuja kalon anash.\n• Te ngjyrat ka edhe «Si telefoni».\n• Alarmi dhe widget-et kanë pamje të re, dhe ▶ i widget-it nis muzikën edhe me app-in e mbyllur.\n• Zgjidh disa këngë njëherësh dhe shtoji në playlistë.\n\nPërmirësime:\n• Këngët që nuk hapeshin në vendin tënd tani luajnë.\n• Podkastet hapen përsëri me të gjitha episodet.",
+  "rich": "Të reja:\n• Pamje e re në të gjitha faqet: Kreu, Kërko, Biblioteka, Radio, lojtari dhe Cilësimet.\n• 116 radio të njohura nga bota. Titulli i këngës te radiot shihet si duhet.\n• «Ndaje» jep lidhjen e këngës: kush e ka Jamyx, e dëgjon menjëherë.\n• Kur telefoni shtrihet, menuja kalon anash.\n• Te ngjyrat ka edhe «Si telefoni».\n• Alarmi dhe widget-et kanë pamje të re, dhe ▶ i widget-it nis muzikën edhe me app-in e mbyllur.\n• Zgjidh disa këngë njëherësh dhe shtoji në playlistë.\n\nPërmirësime:\n• Këngët që nuk hapeshin në vendin tënd tani luajnë.\n• Podkastet hapen përsëri me të gjitha episodet.",
+  "date": "2026-12-25T08:21:39Z",
+  "size": 11307780,
+  "sha256": "f3ef2a2afabed7705c7c112801cf4ada52126c4ae68912b042e6f2210ff1386d",
+  "url": "https://raw.githubusercontent.com/fsigner/jami-apk/main/jami-1749.apk"
+}
