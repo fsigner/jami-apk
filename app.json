@@ -1,0 +1,10 @@
+{
+  "code": 1761,
+  "name": "2.0.98",
+  "notes": "Përmirësime:\n• Sugjerimet e kërkimit shkruhen me shkronjat shqipe si duhet: ç dhe ë.\n• Kërkimet e tua gjenden edhe kur i shkruan pa ç ose ë.\n• Kur kënga që kërkon ka vetëm një version tjetër, aplikacioni të pyet para se ta luajë.",
+  "rich": "Përmirësime:\n• Sugjerimet e kërkimit shkruhen me shkronjat shqipe si duhet: ç dhe ë.\n• Kërkimet e tua gjenden edhe kur i shkruan pa ç ose ë.\n• Kur kënga që kërkon ka vetëm një version tjetër, aplikacioni të pyet para se ta luajë.",
+  "date": "2026-12-31T22:52:58Z",
+  "size": 11488846,
+  "sha256": "d96e0438908ba5cf5fe254e3a3591ce5282a580c8dc046f9d27b0cb81125d819",
+  "url": "https://raw.githubusercontent.com/fsigner/jami-apk/main/jami-1761.apk"
+}
